@@ -1,4 +1,4 @@
-# PixelNet SNES Multi-Out + PixelNet Multi-Out Housing - BETA v3 (untested)
+# PixelNet SNES Multi-Out + PixelNet Multi-Out Housing v1.0
 
 Copyright (c) 2026 PixelNet (Peerluk) - pixelnet.ca
 

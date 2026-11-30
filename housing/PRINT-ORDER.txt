@@ -1,8 +1,8 @@
-PixelNet Multi-Out Housing - BETA v3 - print order
+PixelNet Multi-Out Housing - v1.0 - print order
 (c) 2026 PixelNet - pixelnet.ca
 
 PARTS
-  PixelNet-MultiOut-Housing-beta-v3-NES.stl   the housing   - quantity as agreed
+  PixelNet-MultiOut-Housing-v1.0-NES.stl   the housing   - quantity as agreed
   PixelNet-MultiOut-Cut-Template.stl          cut template  - 1
   PixelNet-MultiOut-Hole-Gauge.stl            hole gauge    - 1
   Units: millimetres. Do not scale.

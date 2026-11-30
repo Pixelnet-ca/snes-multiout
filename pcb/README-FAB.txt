@@ -1,4 +1,4 @@
-PixelNet SNES Multi-Out breakout beta v3 (via-free) - PANEL 2 x 4 (8 boards)
+PixelNet SNES Multi-Out breakout v1.0 (via-free) - PANEL 2 x 4 (8 boards)
 =====================================================================
 
 REQUIRED FABRICATION SETTINGS
@@ -48,7 +48,7 @@ ORDER FORM - fill in exactly like this (PCBWay; JLCPCB uses the same values)
   Vias .................... none on this board (via option doesn't matter)
   Order number (JLCPCB) ... 'Specify a location' (placeholder on the breakaway rail)
   Everything else ......... default
-  Look: PixelNet-SNES-MultiOut-beta-v3-render-blue.png
+  Look: PixelNet-SNES-MultiOut-v1.0-render-blue.png
 
 SEPARATING
   Snap the rail off first, then snap between the columns.

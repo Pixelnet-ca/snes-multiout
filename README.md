@@ -1,17 +1,17 @@
-# PixelNet SNES Multi-Out — BETA v3 (untested)
+# PixelNet SNES Multi-Out — v1.0
 
 Original PixelNet design: a via-free SNES multi-out PCB and a one-piece snap-in housing for
-the NES front loader. **Beta: not yet printed or tested — test before selling.**
+the NES front loader.
 
 ## What's here
 
 | Path | What it is |
 |---|---|
-| `pcb/PixelNet-SNES-MultiOut-beta-v3-panel-2x4-gerbers.zip` | **Order this** — 8 boards on a V-scored panel (PCBWay / JLCPCB) |
-| `pcb/PixelNet-SNES-MultiOut-beta-v3-gerbers.zip` | Single board (fabs need ≥ 50 mm for gold fingers, so use the panel) |
+| `pcb/PixelNet-SNES-MultiOut-v1.0-panel-2x4-gerbers.zip` | **Order this** — 8 boards on a V-scored panel (PCBWay / JLCPCB) |
+| `pcb/PixelNet-SNES-MultiOut-v1.0-gerbers.zip` | Single board (fabs need ≥ 50 mm for gold fingers, so use the panel) |
 | `pcb/README-FAB.txt` | Fab settings + order form, field by field |
-| `housing/PixelNet-MultiOut-Housing-beta-v3-PRINT-PACKAGE.zip` | **Send this to the printer** — STLs + one-page print order |
-| `housing/PixelNet-MultiOut-Housing-beta-v3-STL.zip` | Full housing package (STLs, cut template, hole gauge, assembly notes) |
+| `housing/PixelNet-MultiOut-Housing-v1.0-PRINT-PACKAGE.zip` | **Send this to the printer** — STLs + one-page print order |
+| `housing/PixelNet-MultiOut-Housing-v1.0-STL.zip` | Full housing package (STLs, cut template, hole gauge, assembly notes) |
 | `pcb/*.png`, `housing/*.png` | Renders made from the production files (`-render-blue.png` = the ordered look) |
 
 ## PCB
@@ -36,7 +36,7 @@ the NES front loader. **Beta: not yet printed or tested — test before selling.
 | Solder mask / silkscreen | Blue / White |
 | Everything else | default (no vias on this board) |
 
-![Blue / white render](pcb/PixelNet-SNES-MultiOut-beta-v3-render-blue.png)
+![Blue / white render](pcb/PixelNet-SNES-MultiOut-v1.0-render-blue.png)
 
 ## Housing (NES front loader)
 - Fits a **27.0 × 14.0 mm** hole (corners r 2.25) in the NES rear wall (**2.5 mm**); same hole as other front-loader multi-out mods.
@@ -44,7 +44,7 @@ the NES front loader. **Beta: not yet printed or tested — test before selling.
 - PCB slides in from the back; one #2 × 3/8" (or M2.5 × 10) self-tapping screw.
 - Order in **tough/engineering resin** (JLC3DP or PCBWay SLA).
 
-## Tests before v1.0
+## Tests before selling (first batch)
 1. Cable plug fits snugly, key works, fingers make contact (RGB + audio on a scaler).
 2. Hang ~5 kg from a plugged-in cable for 10 s; plug/unplug 50×.
 3. Snap the housing in/out twice: no white stress marks at the hook roots.
