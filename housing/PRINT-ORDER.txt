@@ -1,0 +1,22 @@
+PixelNet Multi-Out Housing - BETA v3 - print order
+(c) 2026 PixelNet - pixelnet.ca
+
+PARTS
+  PixelNet-MultiOut-Housing-beta-v3-NES.stl   the housing   - quantity as agreed
+  PixelNet-MultiOut-Cut-Template.stl          cut template  - 1
+  PixelNet-MultiOut-Hole-Gauge.stl            hole gauge    - 1
+  Units: millimetres. Do not scale.
+
+RESIN (preferred)
+  Tough / engineering resin (not standard resin, which is brittle).
+  Elongation at break 10 % or more. Any orientation that keeps supports off the
+  plug opening and the 4 snap hooks. Fully cured, supports removed, no sanding.
+
+FDM (if no resin)
+  PETG. Front face down on the bed (file is already oriented), no supports.
+  0.12-0.2 mm layers, 4 walls, 40 %+ infill. No PLA for the housing.
+
+CRITICAL FEATURES (please check)
+  - Plug opening and its top key notch: clean, no blobs or support marks.
+  - 4 snap hooks (2 top, 2 bottom) and their thin slots: free, not fused.
+  - Screw hole on top: open all the way.
