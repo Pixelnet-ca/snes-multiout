@@ -7,9 +7,9 @@ the NES front loader.
 
 | Path | What it is |
 |---|---|
-| `pcb/PixelNet-SNES-MultiOut-v1.0-panel-2x4-gerbers.zip` | **Order this** — 8 boards on a V-scored panel (PCBWay / JLCPCB) |
-| `pcb/PixelNet-SNES-MultiOut-v1.0-gerbers.zip` | Single board (fabs need ≥ 50 mm for gold fingers, so use the panel) |
-| `pcb/README-FAB.txt` | Fab settings + order form, field by field |
+| `pcb/PixelNet-SNES-MultiOut-v1.0-gerbers.zip` | **Single board** — order just the boards you need |
+| `pcb/PixelNet-SNES-MultiOut-v1.0-panel-2x4-gerbers.zip` | **Panel of 8** on V-score snap lines — cheaper per board |
+| `pcb/README-FAB-single.txt`, `pcb/README-FAB-panel.txt` | Fab settings + order form, field by field |
 | `housing/PixelNet-MultiOut-Housing-v1.0-PRINT-PACKAGE.zip` | **Send this to the printer** — STLs + one-page print order |
 | `housing/PixelNet-MultiOut-Housing-v1.0-STL.zip` | Full housing package (STLs, cut template, hole gauge, assembly notes) |
 | `pcb/*.png`, `housing/*.png` | Renders made from the production files (`-render-blue.png` = the ordered look) |
@@ -18,23 +18,26 @@ the NES front loader.
 - 6 gold fingers per side (2.54 mm pitch), each routed **on its own side** to a 4.5 × 2.2 mm pad: no vias.
 - Top = odd pins (1 RED, 3 CSYNC, 5 GND, 7 Y, 9 CVBS, 11 L), bottom = even (2 GRN, 4 BLU, 6 GND, 8 C, 10 +5V, 12 R). Pin 1 is on the right with the fingers toward you, top side up.
 - One plated 2.6 mm hole takes the housing screw and ties GND pin 5 (top) to pin 6 (bottom). Ring under mask; finger ends masked so a screw head can't short anything.
-- Fab: 1.6 mm, hard gold fingers (≥ 30 µin), 45° bevel, ENIG, **blue** mask, **white** silk — see `pcb/README-FAB.txt`.
+- Fab: 1.6 mm, hard gold fingers (≥ 30 µin), 45° bevel, ENIG, **blue** mask, **white** silk — see `pcb/README-FAB-single.txt` / `pcb/README-FAB-panel.txt`.
 
 ### Order form (PCBWay — JLCPCB uses the same values)
-| Field | Value |
-|---|---|
-| Board type | Panel by Customer |
-| X-out allowance | Not Accept |
-| Different design | 1 |
-| Size (sets) | 82 × 70.2 mm (whole panel) |
-| Quantity | 1 set = 8 boards |
-| Layers | 2 |
-| Panel / route | V-score |
-| Thickness | 1.6 mm |
-| Surface finish | Immersion gold (ENIG) + gold fingers, hard gold 30 µin |
-| Gold finger beveling | Yes, 45° |
-| Solder mask / silkscreen | Blue / White |
-| Everything else | default (no vias on this board) |
+| Field | Single board | Panel of 8 |
+|---|---|---|
+| Board type | Single pieces | Panel by Customer |
+| X-out allowance | — | Not Accept |
+| Different design | — | 1 |
+| Size | 20.5 × 25.6 mm | 82 × 70.2 mm (whole panel) |
+| Quantity | boards you want | 1 set = 8 boards |
+| Panel / route | — | V-score |
+| Layers / thickness | 2 / 1.6 mm | 2 / 1.6 mm |
+| Surface finish | ENIG + hard gold fingers 30 µin | ENIG + hard gold fingers 30 µin |
+| Gold finger beveling | Yes, 45° | Yes, 45° |
+| Solder mask / silkscreen | Blue / White | Blue / White |
+| Everything else | default | default |
+
+Heads-up for the single board: some fabs only bevel gold fingers on bigger boards
+(JLCPCB 50 mm minimum, PCBWay 30 mm of finger edge). If it's refused, pick
+"Panel by Supplier" or order the panel.
 
 ![Blue / white render](pcb/PixelNet-SNES-MultiOut-v1.0-render-blue.png)
 
