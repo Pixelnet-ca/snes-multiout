@@ -44,8 +44,8 @@ Heads-up for the single board: some fabs only bevel gold fingers on bigger board
 ## Housing (NES front loader)
 - Fits a **27.0 × 14.0 mm** hole (corners r 2.25) in the NES rear wall (**2.5 mm**); same hole as other front-loader multi-out mods.
 - 4 snap hooks (2 top, 2 bottom). Each hook is part of the plug opening's wall, so a plugged-in cable backs it up; catch faces lean 5°.
-- PCB slides in from the back; one #2 × 3/8" (or M2.5 × 10) self-tapping screw.
-- Order in **tough/engineering resin** (JLC3DP or PCBWay SLA).
+- PCB slides in from the back; one **M2.5 × 10** self-tapping pan-head screw for plastic (head ≤ 4.8 mm). Not #2 (too thin for the 2.0 mm pilot), not M2.6 (the plated hole is 2.6 mm).
+- Order in **Somos Taurus** (PCBWay SLA, ~24 % elongation, no paint); backup **SLS nylon PA12**. Avoid UTR Imagine Black (6–9 % elongation, painted, HDT 46 °C).
 
 ## Tests before selling (first batch)
 1. Cable plug fits snugly, key works, fingers make contact (RGB + audio on a scaler).

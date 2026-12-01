@@ -15,8 +15,9 @@ HOLE IN THE NES REAR WALL
 ASSEMBLY
   1. Push the housing in from the outside until the 4 hooks click behind the wall.
   2. Slide the PCB in from the inside, TOP side up, until its shoulders touch the back.
-  3. One screw from the top: #2 x 3/8" pan-head self-tapping, or M2.5 x 10 self-tapping
-     for plastic. It goes through the PCB's plated hole (also ties GND 5 + 6).
+  3. One screw from the top: M2.5 x 10 self-tapping pan head for plastic, head 4.8 mm
+     max. It goes through the PCB's plated hole (also ties GND 5 + 6).
+     Not a #2 (too thin for the 2.0 mm pilot), not M2.6 (the plated hole is 2.6 mm).
 
 STRENGTH
   - 4 hooks, each one is part of the plug opening's wall: with a cable plugged in the
@@ -26,9 +27,10 @@ STRENGTH
   - Test before shipping: plug a cable, hang ~5 kg from it for 10 s, plug/unplug 50x,
     check for white stress marks at the hook roots.
 
-ORDER IN RESIN (PixelNet standard)
-  JLC3DP or PCBWay, SLA, a TOUGH / engineering resin (not standard white or black,
-  which is brittle). Elongation at break 10 % or more. Parts as-is, no sanding.
+ORDER (PixelNet standard)
+  PCBWay SLA in Somos Taurus (about 24 % elongation at break), natural colour, no paint.
+  Backup: SLS nylon PA12. Avoid UTR Imagine Black (6-9 % elongation, painted,
+  HDT 46 C: brittle hooks and too soft in a warm NES). Parts as-is, no sanding.
   Print the template and gauge on any FDM printer (or add them to the order once).
 
 PRINT IT YOURSELF (FDM): use PETG

@@ -7,12 +7,15 @@ PARTS
   PixelNet-MultiOut-Hole-Gauge.stl            hole gauge    - 1
   Units: millimetres. Do not scale.
 
-RESIN (preferred)
-  Tough / engineering resin (not standard resin, which is brittle).
-  Elongation at break 10 % or more. Any orientation that keeps supports off the
-  plug opening and the 4 snap hooks. Fully cured, supports removed, no sanding.
+MATERIAL
+  SLA: Somos Taurus (about 24 % elongation at break), natural colour, no paint.
+  Backup if Taurus is not available: SLS nylon PA12.
+  Not UTR Imagine Black (6-9 % elongation, painted, HDT 46 C) or other standard
+  resins: too brittle for the snap hooks.
+  Any orientation that keeps supports off the plug opening and the 4 snap hooks.
+  Fully cured, supports removed, no sanding.
 
-FDM (if no resin)
+FDM (if neither)
   PETG. Front face down on the bed (file is already oriented), no supports.
   0.12-0.2 mm layers, 4 walls, 40 %+ infill. No PLA for the housing.
 
