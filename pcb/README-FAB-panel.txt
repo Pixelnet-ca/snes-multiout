@@ -10,9 +10,9 @@ REQUIRED FABRICATION SETTINGS
 
 OTHER SETTINGS
   Layers .................. 2
-  Panel size .............. 82.0 x 70.20 mm (8 boards, 20.5 x 25.6 mm each)
+  Panel size .............. 82.0 x 93.00 mm (8 boards, 20.5 x 25.6 mm each)
   Panelization ............ by customer, V-CUT: YES (see -VCUT.GML, 5 straight lines)
-                            19 mm breakaway rail between the two rows
+                            41.8 mm breakaway rail between the two rows
                             gaps between the finger tongues are milled out
   Order number (JLCPCB) ... 'Specify a location': placeholder JLCJLCJLCJLC on the
                             bottom of the breakaway rail, not on any board
@@ -35,7 +35,7 @@ ORDER FORM - fill in exactly like this (PCBWay; JLCPCB uses the same values)
   Board type .............. Panel by Customer
   X-out allowance ......... Not Accept
   Different design ........ 1
-  Size (sets) ............. 82 x 70.2 mm (whole panel)
+  Size (sets) ............. 82 x 93 mm (whole panel)
   Quantity (sets) ......... 1 set = 8 boards (5 sets = 40 boards)
   Layers .................. 2
   Panel / route process ... V-score

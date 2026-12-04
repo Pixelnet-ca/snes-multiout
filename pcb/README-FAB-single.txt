@@ -37,8 +37,8 @@ ORDER FORM - SINGLE BOARD (PCBWay; JLCPCB uses the same values)
   Silkscreen .............. White
   Everything else ......... default (no vias on this board)
   Look: PixelNet-SNES-MultiOut-v1.0-render-blue.png
-  Heads-up: some fabs only bevel gold fingers on bigger boards (JLCPCB: 50 mm min.,
-  PCBWay: 30 mm of finger edge). If the single board is refused, choose
-  'Panel by Supplier' or order the panel zip (8 boards).
+  Heads-up: fabs only bevel gold fingers on bigger boards (PCBWay: finger edge
+  >= 30 mm and other side >= 45 mm; JLCPCB: 50 mm). For PCBWay, order the 1-up
+  zip (this board in a 32.5 x 47 mm breakaway frame) or the panel zip (8 boards).
 
 (c) 2026 PixelNet - pixelnet.ca. See NOTICE.md for the licence.
