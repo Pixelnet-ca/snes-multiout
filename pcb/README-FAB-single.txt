@@ -1,4 +1,4 @@
-PixelNet SNES Multi-Out breakout v1.0 (via-free) - original PixelNet design
+PixelNet SNES Multi-Out breakout v1.1 (via-free) - original PixelNet design
 =====================================================================
 
 REQUIRED FABRICATION SETTINGS
@@ -36,7 +36,7 @@ ORDER FORM - SINGLE BOARD (PCBWay; JLCPCB uses the same values)
   Solder mask ............. Blue
   Silkscreen .............. White
   Everything else ......... default (no vias on this board)
-  Look: PixelNet-SNES-MultiOut-v1.0-render-blue.png
+  Look: PixelNet-SNES-MultiOut-v1.1-render-blue.png
   Heads-up: fabs only bevel gold fingers on bigger boards (PCBWay: finger edge
   >= 30 mm and other side >= 45 mm; JLCPCB: 50 mm). For PCBWay, order the 1-up
   zip (this board in a 32.5 x 47 mm breakaway frame) or the panel zip (8 boards).

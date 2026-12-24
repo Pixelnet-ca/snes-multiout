@@ -1,9 +1,9 @@
-PixelNet Multi-Out Housing v1.0 - NES front loader
+PixelNet Multi-Out Housing v1.1 - NES front loader
 Original PixelNet design (c) 2026 PixelNet - pixelnet.ca - CC BY 4.0 (see NOTICE.md)
-For the PixelNet SNES Multi-Out v1.0 PCB.
+For the PixelNet SNES Multi-Out v1.1 PCB.
 
 FILES
-  PixelNet-MultiOut-Housing-v1.0-NES.stl the housing (NES rear wall 2.5 mm)
+  PixelNet-MultiOut-Housing-v1.1-NES.stl the housing (3.3 mm space for the ~3.0 mm NES wall)
   PixelNet-MultiOut-Cut-Template.stl      lay on the case, trace the window
   PixelNet-MultiOut-Hole-Gauge.stl        file the hole until this just slides through
 

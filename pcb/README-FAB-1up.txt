@@ -1,4 +1,4 @@
-PixelNet SNES Multi-Out breakout v1.0 (via-free) - ONE BOARD IN A 1-UP FRAME
+PixelNet SNES Multi-Out breakout v1.1 (via-free) - ONE BOARD IN A 1-UP FRAME
 =====================================================================
 
 REQUIRED FABRICATION SETTINGS
