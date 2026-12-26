@@ -3,6 +3,8 @@
 Original PixelNet design: a via-free SNES multi-out PCB and a one-piece snap-in housing for
 the NES front loader.
 
+> **Front-loading NES only, for now.** The housing is made for the original front-loading NES. Other models, like the top loader, still have to be tested and may need a different housing.
+
 ## What changed in v1.1
 - **Housing:** the space for the NES rear wall goes from 2.5 mm to **3.3 mm**. On a real NES the wall is about 3.0 mm thick, so the v1.0 hooks could not clip behind it.
 - **Housing:** the two bottom hooks now reach 1.0 mm past the hole edge like the top ones (they reached 2.1 mm in v1.0).
